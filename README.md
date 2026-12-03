@@ -1,14 +1,13 @@
 # Resonus Web
 
-A community web port of [Resonus](https://github.com/juananzzz/resonus), packaged
+A web port of [Resonus](https://github.com/juananzzz/resonus), packaged
 as a Docker app. Desktop and mobile layouts, browser playback, lyrics, playlists,
-local-folder import and offline downloads. Bring your own music server; this
-container serves the player and proxies requests to an existing server.
+local-folder import and offline downloads.
 
 ## Quick start
 
 ---
-You can use music.app.sushil.co.uk, and setup with your own login details.
+You can use music.app.sushil.co.uk, for a quick already hosted solution.
 ---
 
 Requires Docker Engine with the Compose plugin and an existing Navidrome or
@@ -25,17 +24,9 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-Open **http://localhost:8080** on the Docker host. Add a profile, select your
-server type and sign in with your music-server account. **Leave the prefilled
-server address as the Resonus website address** to use the configured proxy.
-No account credentials belong in `.env`.
+Opens on port 8080 **http://localhost:8080**.
 
 `MUSIC_SERVER_URL` is resolved inside Docker: for example `http://192.168.1.20:4533`
-or `https://navidrome.example.com`. The supplied `host.docker.internal` alias
-reaches the Docker host; the backend must listen on an address reachable from
-the container, not only host loopback. Use an origin with no trailing slash or
-subpath. A Docker service name works if you attach both services to the same
-network; no existing external network is required by this repository.
 
 ## On your server
 
