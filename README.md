@@ -6,6 +6,7 @@ local-folder import and offline downloads.
 
 ## Quick start
 
+[Original Resonus README](https://github.com/Sushil2700/resonus-web-port/tree/main/app)
 ---
 You can use music.app.sushil.co.uk, for a quick already hosted solution.
 ---
